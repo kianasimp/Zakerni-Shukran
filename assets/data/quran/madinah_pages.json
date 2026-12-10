@@ -1,0 +1,4235 @@
+{
+  "source": "Quran.com API v4 (Madinah page numbers)",
+  "sourceUrl": "https://api.quran.com/api/v4/verses/by_chapter/{chapter}?fields=page_number,chapter_id&per_page=300",
+  "pageCount": 604,
+  "pages": [
+    {
+      "number": 1,
+      "startSurah": 1,
+      "startAyah": 1,
+      "endSurah": 1,
+      "endAyah": 7
+    },
+    {
+      "number": 2,
+      "startSurah": 2,
+      "startAyah": 1,
+      "endSurah": 2,
+      "endAyah": 5
+    },
+    {
+      "number": 3,
+      "startSurah": 2,
+      "startAyah": 6,
+      "endSurah": 2,
+      "endAyah": 16
+    },
+    {
+      "number": 4,
+      "startSurah": 2,
+      "startAyah": 17,
+      "endSurah": 2,
+      "endAyah": 24
+    },
+    {
+      "number": 5,
+      "startSurah": 2,
+      "startAyah": 25,
+      "endSurah": 2,
+      "endAyah": 29
+    },
+    {
+      "number": 6,
+      "startSurah": 2,
+      "startAyah": 30,
+      "endSurah": 2,
+      "endAyah": 37
+    },
+    {
+      "number": 7,
+      "startSurah": 2,
+      "startAyah": 38,
+      "endSurah": 2,
+      "endAyah": 48
+    },
+    {
+      "number": 8,
+      "startSurah": 2,
+      "startAyah": 49,
+      "endSurah": 2,
+      "endAyah": 57
+    },
+    {
+      "number": 9,
+      "startSurah": 2,
+      "startAyah": 58,
+      "endSurah": 2,
+      "endAyah": 61
+    },
+    {
+      "number": 10,
+      "startSurah": 2,
+      "startAyah": 62,
+      "endSurah": 2,
+      "endAyah": 69
+    },
+    {
+      "number": 11,
+      "startSurah": 2,
+      "startAyah": 70,
+      "endSurah": 2,
+      "endAyah": 76
+    },
+    {
+      "number": 12,
+      "startSurah": 2,
+      "startAyah": 77,
+      "endSurah": 2,
+      "endAyah": 83
+    },
+    {
+      "number": 13,
+      "startSurah": 2,
+      "startAyah": 84,
+      "endSurah": 2,
+      "endAyah": 88
+    },
+    {
+      "number": 14,
+      "startSurah": 2,
+      "startAyah": 89,
+      "endSurah": 2,
+      "endAyah": 93
+    },
+    {
+      "number": 15,
+      "startSurah": 2,
+      "startAyah": 94,
+      "endSurah": 2,
+      "endAyah": 101
+    },
+    {
+      "number": 16,
+      "startSurah": 2,
+      "startAyah": 102,
+      "endSurah": 2,
+      "endAyah": 105
+    },
+    {
+      "number": 17,
+      "startSurah": 2,
+      "startAyah": 106,
+      "endSurah": 2,
+      "endAyah": 112
+    },
+    {
+      "number": 18,
+      "startSurah": 2,
+      "startAyah": 113,
+      "endSurah": 2,
+      "endAyah": 119
+    },
+    {
+      "number": 19,
+      "startSurah": 2,
+      "startAyah": 120,
+      "endSurah": 2,
+      "endAyah": 126
+    },
+    {
+      "number": 20,
+      "startSurah": 2,
+      "startAyah": 127,
+      "endSurah": 2,
+      "endAyah": 134
+    },
+    {
+      "number": 21,
+      "startSurah": 2,
+      "startAyah": 135,
+      "endSurah": 2,
+      "endAyah": 141
+    },
+    {
+      "number": 22,
+      "startSurah": 2,
+      "startAyah": 142,
+      "endSurah": 2,
+      "endAyah": 145
+    },
+    {
+      "number": 23,
+      "startSurah": 2,
+      "startAyah": 146,
+      "endSurah": 2,
+      "endAyah": 153
+    },
+    {
+      "number": 24,
+      "startSurah": 2,
+      "startAyah": 154,
+      "endSurah": 2,
+      "endAyah": 163
+    },
+    {
+      "number": 25,
+      "startSurah": 2,
+      "startAyah": 164,
+      "endSurah": 2,
+      "endAyah": 169
+    },
+    {
+      "number": 26,
+      "startSurah": 2,
+      "startAyah": 170,
+      "endSurah": 2,
+      "endAyah": 176
+    },
+    {
+      "number": 27,
+      "startSurah": 2,
+      "startAyah": 177,
+      "endSurah": 2,
+      "endAyah": 181
+    },
+    {
+      "number": 28,
+      "startSurah": 2,
+      "startAyah": 182,
+      "endSurah": 2,
+      "endAyah": 186
+    },
+    {
+      "number": 29,
+      "startSurah": 2,
+      "startAyah": 187,
+      "endSurah": 2,
+      "endAyah": 190
+    },
+    {
+      "number": 30,
+      "startSurah": 2,
+      "startAyah": 191,
+      "endSurah": 2,
+      "endAyah": 196
+    },
+    {
+      "number": 31,
+      "startSurah": 2,
+      "startAyah": 197,
+      "endSurah": 2,
+      "endAyah": 202
+    },
+    {
+      "number": 32,
+      "startSurah": 2,
+      "startAyah": 203,
+      "endSurah": 2,
+      "endAyah": 210
+    },
+    {
+      "number": 33,
+      "startSurah": 2,
+      "startAyah": 211,
+      "endSurah": 2,
+      "endAyah": 215
+    },
+    {
+      "number": 34,
+      "startSurah": 2,
+      "startAyah": 216,
+      "endSurah": 2,
+      "endAyah": 219
+    },
+    {
+      "number": 35,
+      "startSurah": 2,
+      "startAyah": 220,
+      "endSurah": 2,
+      "endAyah": 224
+    },
+    {
+      "number": 36,
+      "startSurah": 2,
+      "startAyah": 225,
+      "endSurah": 2,
+      "endAyah": 230
+    },
+    {
+      "number": 37,
+      "startSurah": 2,
+      "startAyah": 231,
+      "endSurah": 2,
+      "endAyah": 233
+    },
+    {
+      "number": 38,
+      "startSurah": 2,
+      "startAyah": 234,
+      "endSurah": 2,
+      "endAyah": 237
+    },
+    {
+      "number": 39,
+      "startSurah": 2,
+      "startAyah": 238,
+      "endSurah": 2,
+      "endAyah": 245
+    },
+    {
+      "number": 40,
+      "startSurah": 2,
+      "startAyah": 246,
+      "endSurah": 2,
+      "endAyah": 248
+    },
+    {
+      "number": 41,
+      "startSurah": 2,
+      "startAyah": 249,
+      "endSurah": 2,
+      "endAyah": 252
+    },
+    {
+      "number": 42,
+      "startSurah": 2,
+      "startAyah": 253,
+      "endSurah": 2,
+      "endAyah": 256
+    },
+    {
+      "number": 43,
+      "startSurah": 2,
+      "startAyah": 257,
+      "endSurah": 2,
+      "endAyah": 259
+    },
+    {
+      "number": 44,
+      "startSurah": 2,
+      "startAyah": 260,
+      "endSurah": 2,
+      "endAyah": 264
+    },
+    {
+      "number": 45,
+      "startSurah": 2,
+      "startAyah": 265,
+      "endSurah": 2,
+      "endAyah": 269
+    },
+    {
+      "number": 46,
+      "startSurah": 2,
+      "startAyah": 270,
+      "endSurah": 2,
+      "endAyah": 274
+    },
+    {
+      "number": 47,
+      "startSurah": 2,
+      "startAyah": 275,
+      "endSurah": 2,
+      "endAyah": 281
+    },
+    {
+      "number": 48,
+      "startSurah": 2,
+      "startAyah": 282,
+      "endSurah": 2,
+      "endAyah": 282
+    },
+    {
+      "number": 49,
+      "startSurah": 2,
+      "startAyah": 283,
+      "endSurah": 2,
+      "endAyah": 286
+    },
+    {
+      "number": 50,
+      "startSurah": 3,
+      "startAyah": 1,
+      "endSurah": 3,
+      "endAyah": 9
+    },
+    {
+      "number": 51,
+      "startSurah": 3,
+      "startAyah": 10,
+      "endSurah": 3,
+      "endAyah": 15
+    },
+    {
+      "number": 52,
+      "startSurah": 3,
+      "startAyah": 16,
+      "endSurah": 3,
+      "endAyah": 22
+    },
+    {
+      "number": 53,
+      "startSurah": 3,
+      "startAyah": 23,
+      "endSurah": 3,
+      "endAyah": 29
+    },
+    {
+      "number": 54,
+      "startSurah": 3,
+      "startAyah": 30,
+      "endSurah": 3,
+      "endAyah": 37
+    },
+    {
+      "number": 55,
+      "startSurah": 3,
+      "startAyah": 38,
+      "endSurah": 3,
+      "endAyah": 45
+    },
+    {
+      "number": 56,
+      "startSurah": 3,
+      "startAyah": 46,
+      "endSurah": 3,
+      "endAyah": 52
+    },
+    {
+      "number": 57,
+      "startSurah": 3,
+      "startAyah": 53,
+      "endSurah": 3,
+      "endAyah": 61
+    },
+    {
+      "number": 58,
+      "startSurah": 3,
+      "startAyah": 62,
+      "endSurah": 3,
+      "endAyah": 70
+    },
+    {
+      "number": 59,
+      "startSurah": 3,
+      "startAyah": 71,
+      "endSurah": 3,
+      "endAyah": 77
+    },
+    {
+      "number": 60,
+      "startSurah": 3,
+      "startAyah": 78,
+      "endSurah": 3,
+      "endAyah": 83
+    },
+    {
+      "number": 61,
+      "startSurah": 3,
+      "startAyah": 84,
+      "endSurah": 3,
+      "endAyah": 91
+    },
+    {
+      "number": 62,
+      "startSurah": 3,
+      "startAyah": 92,
+      "endSurah": 3,
+      "endAyah": 100
+    },
+    {
+      "number": 63,
+      "startSurah": 3,
+      "startAyah": 101,
+      "endSurah": 3,
+      "endAyah": 108
+    },
+    {
+      "number": 64,
+      "startSurah": 3,
+      "startAyah": 109,
+      "endSurah": 3,
+      "endAyah": 115
+    },
+    {
+      "number": 65,
+      "startSurah": 3,
+      "startAyah": 116,
+      "endSurah": 3,
+      "endAyah": 121
+    },
+    {
+      "number": 66,
+      "startSurah": 3,
+      "startAyah": 122,
+      "endSurah": 3,
+      "endAyah": 132
+    },
+    {
+      "number": 67,
+      "startSurah": 3,
+      "startAyah": 133,
+      "endSurah": 3,
+      "endAyah": 140
+    },
+    {
+      "number": 68,
+      "startSurah": 3,
+      "startAyah": 141,
+      "endSurah": 3,
+      "endAyah": 148
+    },
+    {
+      "number": 69,
+      "startSurah": 3,
+      "startAyah": 149,
+      "endSurah": 3,
+      "endAyah": 153
+    },
+    {
+      "number": 70,
+      "startSurah": 3,
+      "startAyah": 154,
+      "endSurah": 3,
+      "endAyah": 157
+    },
+    {
+      "number": 71,
+      "startSurah": 3,
+      "startAyah": 158,
+      "endSurah": 3,
+      "endAyah": 165
+    },
+    {
+      "number": 72,
+      "startSurah": 3,
+      "startAyah": 166,
+      "endSurah": 3,
+      "endAyah": 173
+    },
+    {
+      "number": 73,
+      "startSurah": 3,
+      "startAyah": 174,
+      "endSurah": 3,
+      "endAyah": 180
+    },
+    {
+      "number": 74,
+      "startSurah": 3,
+      "startAyah": 181,
+      "endSurah": 3,
+      "endAyah": 186
+    },
+    {
+      "number": 75,
+      "startSurah": 3,
+      "startAyah": 187,
+      "endSurah": 3,
+      "endAyah": 194
+    },
+    {
+      "number": 76,
+      "startSurah": 3,
+      "startAyah": 195,
+      "endSurah": 3,
+      "endAyah": 200
+    },
+    {
+      "number": 77,
+      "startSurah": 4,
+      "startAyah": 1,
+      "endSurah": 4,
+      "endAyah": 6
+    },
+    {
+      "number": 78,
+      "startSurah": 4,
+      "startAyah": 7,
+      "endSurah": 4,
+      "endAyah": 11
+    },
+    {
+      "number": 79,
+      "startSurah": 4,
+      "startAyah": 12,
+      "endSurah": 4,
+      "endAyah": 14
+    },
+    {
+      "number": 80,
+      "startSurah": 4,
+      "startAyah": 15,
+      "endSurah": 4,
+      "endAyah": 19
+    },
+    {
+      "number": 81,
+      "startSurah": 4,
+      "startAyah": 20,
+      "endSurah": 4,
+      "endAyah": 23
+    },
+    {
+      "number": 82,
+      "startSurah": 4,
+      "startAyah": 24,
+      "endSurah": 4,
+      "endAyah": 26
+    },
+    {
+      "number": 83,
+      "startSurah": 4,
+      "startAyah": 27,
+      "endSurah": 4,
+      "endAyah": 33
+    },
+    {
+      "number": 84,
+      "startSurah": 4,
+      "startAyah": 34,
+      "endSurah": 4,
+      "endAyah": 37
+    },
+    {
+      "number": 85,
+      "startSurah": 4,
+      "startAyah": 38,
+      "endSurah": 4,
+      "endAyah": 44
+    },
+    {
+      "number": 86,
+      "startSurah": 4,
+      "startAyah": 45,
+      "endSurah": 4,
+      "endAyah": 51
+    },
+    {
+      "number": 87,
+      "startSurah": 4,
+      "startAyah": 52,
+      "endSurah": 4,
+      "endAyah": 59
+    },
+    {
+      "number": 88,
+      "startSurah": 4,
+      "startAyah": 60,
+      "endSurah": 4,
+      "endAyah": 65
+    },
+    {
+      "number": 89,
+      "startSurah": 4,
+      "startAyah": 66,
+      "endSurah": 4,
+      "endAyah": 74
+    },
+    {
+      "number": 90,
+      "startSurah": 4,
+      "startAyah": 75,
+      "endSurah": 4,
+      "endAyah": 79
+    },
+    {
+      "number": 91,
+      "startSurah": 4,
+      "startAyah": 80,
+      "endSurah": 4,
+      "endAyah": 86
+    },
+    {
+      "number": 92,
+      "startSurah": 4,
+      "startAyah": 87,
+      "endSurah": 4,
+      "endAyah": 91
+    },
+    {
+      "number": 93,
+      "startSurah": 4,
+      "startAyah": 92,
+      "endSurah": 4,
+      "endAyah": 94
+    },
+    {
+      "number": 94,
+      "startSurah": 4,
+      "startAyah": 95,
+      "endSurah": 4,
+      "endAyah": 101
+    },
+    {
+      "number": 95,
+      "startSurah": 4,
+      "startAyah": 102,
+      "endSurah": 4,
+      "endAyah": 105
+    },
+    {
+      "number": 96,
+      "startSurah": 4,
+      "startAyah": 106,
+      "endSurah": 4,
+      "endAyah": 113
+    },
+    {
+      "number": 97,
+      "startSurah": 4,
+      "startAyah": 114,
+      "endSurah": 4,
+      "endAyah": 121
+    },
+    {
+      "number": 98,
+      "startSurah": 4,
+      "startAyah": 122,
+      "endSurah": 4,
+      "endAyah": 127
+    },
+    {
+      "number": 99,
+      "startSurah": 4,
+      "startAyah": 128,
+      "endSurah": 4,
+      "endAyah": 134
+    },
+    {
+      "number": 100,
+      "startSurah": 4,
+      "startAyah": 135,
+      "endSurah": 4,
+      "endAyah": 140
+    },
+    {
+      "number": 101,
+      "startSurah": 4,
+      "startAyah": 141,
+      "endSurah": 4,
+      "endAyah": 147
+    },
+    {
+      "number": 102,
+      "startSurah": 4,
+      "startAyah": 148,
+      "endSurah": 4,
+      "endAyah": 154
+    },
+    {
+      "number": 103,
+      "startSurah": 4,
+      "startAyah": 155,
+      "endSurah": 4,
+      "endAyah": 162
+    },
+    {
+      "number": 104,
+      "startSurah": 4,
+      "startAyah": 163,
+      "endSurah": 4,
+      "endAyah": 170
+    },
+    {
+      "number": 105,
+      "startSurah": 4,
+      "startAyah": 171,
+      "endSurah": 4,
+      "endAyah": 175
+    },
+    {
+      "number": 106,
+      "startSurah": 4,
+      "startAyah": 176,
+      "endSurah": 5,
+      "endAyah": 2
+    },
+    {
+      "number": 107,
+      "startSurah": 5,
+      "startAyah": 3,
+      "endSurah": 5,
+      "endAyah": 5
+    },
+    {
+      "number": 108,
+      "startSurah": 5,
+      "startAyah": 6,
+      "endSurah": 5,
+      "endAyah": 9
+    },
+    {
+      "number": 109,
+      "startSurah": 5,
+      "startAyah": 10,
+      "endSurah": 5,
+      "endAyah": 13
+    },
+    {
+      "number": 110,
+      "startSurah": 5,
+      "startAyah": 14,
+      "endSurah": 5,
+      "endAyah": 17
+    },
+    {
+      "number": 111,
+      "startSurah": 5,
+      "startAyah": 18,
+      "endSurah": 5,
+      "endAyah": 23
+    },
+    {
+      "number": 112,
+      "startSurah": 5,
+      "startAyah": 24,
+      "endSurah": 5,
+      "endAyah": 31
+    },
+    {
+      "number": 113,
+      "startSurah": 5,
+      "startAyah": 32,
+      "endSurah": 5,
+      "endAyah": 36
+    },
+    {
+      "number": 114,
+      "startSurah": 5,
+      "startAyah": 37,
+      "endSurah": 5,
+      "endAyah": 41
+    },
+    {
+      "number": 115,
+      "startSurah": 5,
+      "startAyah": 42,
+      "endSurah": 5,
+      "endAyah": 45
+    },
+    {
+      "number": 116,
+      "startSurah": 5,
+      "startAyah": 46,
+      "endSurah": 5,
+      "endAyah": 50
+    },
+    {
+      "number": 117,
+      "startSurah": 5,
+      "startAyah": 51,
+      "endSurah": 5,
+      "endAyah": 57
+    },
+    {
+      "number": 118,
+      "startSurah": 5,
+      "startAyah": 58,
+      "endSurah": 5,
+      "endAyah": 64
+    },
+    {
+      "number": 119,
+      "startSurah": 5,
+      "startAyah": 65,
+      "endSurah": 5,
+      "endAyah": 70
+    },
+    {
+      "number": 120,
+      "startSurah": 5,
+      "startAyah": 71,
+      "endSurah": 5,
+      "endAyah": 76
+    },
+    {
+      "number": 121,
+      "startSurah": 5,
+      "startAyah": 77,
+      "endSurah": 5,
+      "endAyah": 82
+    },
+    {
+      "number": 122,
+      "startSurah": 5,
+      "startAyah": 83,
+      "endSurah": 5,
+      "endAyah": 89
+    },
+    {
+      "number": 123,
+      "startSurah": 5,
+      "startAyah": 90,
+      "endSurah": 5,
+      "endAyah": 95
+    },
+    {
+      "number": 124,
+      "startSurah": 5,
+      "startAyah": 96,
+      "endSurah": 5,
+      "endAyah": 103
+    },
+    {
+      "number": 125,
+      "startSurah": 5,
+      "startAyah": 104,
+      "endSurah": 5,
+      "endAyah": 108
+    },
+    {
+      "number": 126,
+      "startSurah": 5,
+      "startAyah": 109,
+      "endSurah": 5,
+      "endAyah": 113
+    },
+    {
+      "number": 127,
+      "startSurah": 5,
+      "startAyah": 114,
+      "endSurah": 5,
+      "endAyah": 120
+    },
+    {
+      "number": 128,
+      "startSurah": 6,
+      "startAyah": 1,
+      "endSurah": 6,
+      "endAyah": 8
+    },
+    {
+      "number": 129,
+      "startSurah": 6,
+      "startAyah": 9,
+      "endSurah": 6,
+      "endAyah": 18
+    },
+    {
+      "number": 130,
+      "startSurah": 6,
+      "startAyah": 19,
+      "endSurah": 6,
+      "endAyah": 27
+    },
+    {
+      "number": 131,
+      "startSurah": 6,
+      "startAyah": 28,
+      "endSurah": 6,
+      "endAyah": 35
+    },
+    {
+      "number": 132,
+      "startSurah": 6,
+      "startAyah": 36,
+      "endSurah": 6,
+      "endAyah": 44
+    },
+    {
+      "number": 133,
+      "startSurah": 6,
+      "startAyah": 45,
+      "endSurah": 6,
+      "endAyah": 52
+    },
+    {
+      "number": 134,
+      "startSurah": 6,
+      "startAyah": 53,
+      "endSurah": 6,
+      "endAyah": 59
+    },
+    {
+      "number": 135,
+      "startSurah": 6,
+      "startAyah": 60,
+      "endSurah": 6,
+      "endAyah": 68
+    },
+    {
+      "number": 136,
+      "startSurah": 6,
+      "startAyah": 69,
+      "endSurah": 6,
+      "endAyah": 73
+    },
+    {
+      "number": 137,
+      "startSurah": 6,
+      "startAyah": 74,
+      "endSurah": 6,
+      "endAyah": 81
+    },
+    {
+      "number": 138,
+      "startSurah": 6,
+      "startAyah": 82,
+      "endSurah": 6,
+      "endAyah": 90
+    },
+    {
+      "number": 139,
+      "startSurah": 6,
+      "startAyah": 91,
+      "endSurah": 6,
+      "endAyah": 94
+    },
+    {
+      "number": 140,
+      "startSurah": 6,
+      "startAyah": 95,
+      "endSurah": 6,
+      "endAyah": 101
+    },
+    {
+      "number": 141,
+      "startSurah": 6,
+      "startAyah": 102,
+      "endSurah": 6,
+      "endAyah": 110
+    },
+    {
+      "number": 142,
+      "startSurah": 6,
+      "startAyah": 111,
+      "endSurah": 6,
+      "endAyah": 118
+    },
+    {
+      "number": 143,
+      "startSurah": 6,
+      "startAyah": 119,
+      "endSurah": 6,
+      "endAyah": 124
+    },
+    {
+      "number": 144,
+      "startSurah": 6,
+      "startAyah": 125,
+      "endSurah": 6,
+      "endAyah": 131
+    },
+    {
+      "number": 145,
+      "startSurah": 6,
+      "startAyah": 132,
+      "endSurah": 6,
+      "endAyah": 137
+    },
+    {
+      "number": 146,
+      "startSurah": 6,
+      "startAyah": 138,
+      "endSurah": 6,
+      "endAyah": 142
+    },
+    {
+      "number": 147,
+      "startSurah": 6,
+      "startAyah": 143,
+      "endSurah": 6,
+      "endAyah": 146
+    },
+    {
+      "number": 148,
+      "startSurah": 6,
+      "startAyah": 147,
+      "endSurah": 6,
+      "endAyah": 151
+    },
+    {
+      "number": 149,
+      "startSurah": 6,
+      "startAyah": 152,
+      "endSurah": 6,
+      "endAyah": 157
+    },
+    {
+      "number": 150,
+      "startSurah": 6,
+      "startAyah": 158,
+      "endSurah": 6,
+      "endAyah": 165
+    },
+    {
+      "number": 151,
+      "startSurah": 7,
+      "startAyah": 1,
+      "endSurah": 7,
+      "endAyah": 11
+    },
+    {
+      "number": 152,
+      "startSurah": 7,
+      "startAyah": 12,
+      "endSurah": 7,
+      "endAyah": 22
+    },
+    {
+      "number": 153,
+      "startSurah": 7,
+      "startAyah": 23,
+      "endSurah": 7,
+      "endAyah": 30
+    },
+    {
+      "number": 154,
+      "startSurah": 7,
+      "startAyah": 31,
+      "endSurah": 7,
+      "endAyah": 37
+    },
+    {
+      "number": 155,
+      "startSurah": 7,
+      "startAyah": 38,
+      "endSurah": 7,
+      "endAyah": 43
+    },
+    {
+      "number": 156,
+      "startSurah": 7,
+      "startAyah": 44,
+      "endSurah": 7,
+      "endAyah": 51
+    },
+    {
+      "number": 157,
+      "startSurah": 7,
+      "startAyah": 52,
+      "endSurah": 7,
+      "endAyah": 57
+    },
+    {
+      "number": 158,
+      "startSurah": 7,
+      "startAyah": 58,
+      "endSurah": 7,
+      "endAyah": 67
+    },
+    {
+      "number": 159,
+      "startSurah": 7,
+      "startAyah": 68,
+      "endSurah": 7,
+      "endAyah": 73
+    },
+    {
+      "number": 160,
+      "startSurah": 7,
+      "startAyah": 74,
+      "endSurah": 7,
+      "endAyah": 81
+    },
+    {
+      "number": 161,
+      "startSurah": 7,
+      "startAyah": 82,
+      "endSurah": 7,
+      "endAyah": 87
+    },
+    {
+      "number": 162,
+      "startSurah": 7,
+      "startAyah": 88,
+      "endSurah": 7,
+      "endAyah": 95
+    },
+    {
+      "number": 163,
+      "startSurah": 7,
+      "startAyah": 96,
+      "endSurah": 7,
+      "endAyah": 104
+    },
+    {
+      "number": 164,
+      "startSurah": 7,
+      "startAyah": 105,
+      "endSurah": 7,
+      "endAyah": 120
+    },
+    {
+      "number": 165,
+      "startSurah": 7,
+      "startAyah": 121,
+      "endSurah": 7,
+      "endAyah": 130
+    },
+    {
+      "number": 166,
+      "startSurah": 7,
+      "startAyah": 131,
+      "endSurah": 7,
+      "endAyah": 137
+    },
+    {
+      "number": 167,
+      "startSurah": 7,
+      "startAyah": 138,
+      "endSurah": 7,
+      "endAyah": 143
+    },
+    {
+      "number": 168,
+      "startSurah": 7,
+      "startAyah": 144,
+      "endSurah": 7,
+      "endAyah": 149
+    },
+    {
+      "number": 169,
+      "startSurah": 7,
+      "startAyah": 150,
+      "endSurah": 7,
+      "endAyah": 155
+    },
+    {
+      "number": 170,
+      "startSurah": 7,
+      "startAyah": 156,
+      "endSurah": 7,
+      "endAyah": 159
+    },
+    {
+      "number": 171,
+      "startSurah": 7,
+      "startAyah": 160,
+      "endSurah": 7,
+      "endAyah": 163
+    },
+    {
+      "number": 172,
+      "startSurah": 7,
+      "startAyah": 164,
+      "endSurah": 7,
+      "endAyah": 170
+    },
+    {
+      "number": 173,
+      "startSurah": 7,
+      "startAyah": 171,
+      "endSurah": 7,
+      "endAyah": 178
+    },
+    {
+      "number": 174,
+      "startSurah": 7,
+      "startAyah": 179,
+      "endSurah": 7,
+      "endAyah": 187
+    },
+    {
+      "number": 175,
+      "startSurah": 7,
+      "startAyah": 188,
+      "endSurah": 7,
+      "endAyah": 195
+    },
+    {
+      "number": 176,
+      "startSurah": 7,
+      "startAyah": 196,
+      "endSurah": 7,
+      "endAyah": 206
+    },
+    {
+      "number": 177,
+      "startSurah": 8,
+      "startAyah": 1,
+      "endSurah": 8,
+      "endAyah": 8
+    },
+    {
+      "number": 178,
+      "startSurah": 8,
+      "startAyah": 9,
+      "endSurah": 8,
+      "endAyah": 16
+    },
+    {
+      "number": 179,
+      "startSurah": 8,
+      "startAyah": 17,
+      "endSurah": 8,
+      "endAyah": 25
+    },
+    {
+      "number": 180,
+      "startSurah": 8,
+      "startAyah": 26,
+      "endSurah": 8,
+      "endAyah": 33
+    },
+    {
+      "number": 181,
+      "startSurah": 8,
+      "startAyah": 34,
+      "endSurah": 8,
+      "endAyah": 40
+    },
+    {
+      "number": 182,
+      "startSurah": 8,
+      "startAyah": 41,
+      "endSurah": 8,
+      "endAyah": 45
+    },
+    {
+      "number": 183,
+      "startSurah": 8,
+      "startAyah": 46,
+      "endSurah": 8,
+      "endAyah": 52
+    },
+    {
+      "number": 184,
+      "startSurah": 8,
+      "startAyah": 53,
+      "endSurah": 8,
+      "endAyah": 61
+    },
+    {
+      "number": 185,
+      "startSurah": 8,
+      "startAyah": 62,
+      "endSurah": 8,
+      "endAyah": 69
+    },
+    {
+      "number": 186,
+      "startSurah": 8,
+      "startAyah": 70,
+      "endSurah": 8,
+      "endAyah": 75
+    },
+    {
+      "number": 187,
+      "startSurah": 9,
+      "startAyah": 1,
+      "endSurah": 9,
+      "endAyah": 6
+    },
+    {
+      "number": 188,
+      "startSurah": 9,
+      "startAyah": 7,
+      "endSurah": 9,
+      "endAyah": 13
+    },
+    {
+      "number": 189,
+      "startSurah": 9,
+      "startAyah": 14,
+      "endSurah": 9,
+      "endAyah": 20
+    },
+    {
+      "number": 190,
+      "startSurah": 9,
+      "startAyah": 21,
+      "endSurah": 9,
+      "endAyah": 26
+    },
+    {
+      "number": 191,
+      "startSurah": 9,
+      "startAyah": 27,
+      "endSurah": 9,
+      "endAyah": 31
+    },
+    {
+      "number": 192,
+      "startSurah": 9,
+      "startAyah": 32,
+      "endSurah": 9,
+      "endAyah": 36
+    },
+    {
+      "number": 193,
+      "startSurah": 9,
+      "startAyah": 37,
+      "endSurah": 9,
+      "endAyah": 40
+    },
+    {
+      "number": 194,
+      "startSurah": 9,
+      "startAyah": 41,
+      "endSurah": 9,
+      "endAyah": 47
+    },
+    {
+      "number": 195,
+      "startSurah": 9,
+      "startAyah": 48,
+      "endSurah": 9,
+      "endAyah": 54
+    },
+    {
+      "number": 196,
+      "startSurah": 9,
+      "startAyah": 55,
+      "endSurah": 9,
+      "endAyah": 61
+    },
+    {
+      "number": 197,
+      "startSurah": 9,
+      "startAyah": 62,
+      "endSurah": 9,
+      "endAyah": 68
+    },
+    {
+      "number": 198,
+      "startSurah": 9,
+      "startAyah": 69,
+      "endSurah": 9,
+      "endAyah": 72
+    },
+    {
+      "number": 199,
+      "startSurah": 9,
+      "startAyah": 73,
+      "endSurah": 9,
+      "endAyah": 79
+    },
+    {
+      "number": 200,
+      "startSurah": 9,
+      "startAyah": 80,
+      "endSurah": 9,
+      "endAyah": 86
+    },
+    {
+      "number": 201,
+      "startSurah": 9,
+      "startAyah": 87,
+      "endSurah": 9,
+      "endAyah": 93
+    },
+    {
+      "number": 202,
+      "startSurah": 9,
+      "startAyah": 94,
+      "endSurah": 9,
+      "endAyah": 99
+    },
+    {
+      "number": 203,
+      "startSurah": 9,
+      "startAyah": 100,
+      "endSurah": 9,
+      "endAyah": 106
+    },
+    {
+      "number": 204,
+      "startSurah": 9,
+      "startAyah": 107,
+      "endSurah": 9,
+      "endAyah": 111
+    },
+    {
+      "number": 205,
+      "startSurah": 9,
+      "startAyah": 112,
+      "endSurah": 9,
+      "endAyah": 117
+    },
+    {
+      "number": 206,
+      "startSurah": 9,
+      "startAyah": 118,
+      "endSurah": 9,
+      "endAyah": 122
+    },
+    {
+      "number": 207,
+      "startSurah": 9,
+      "startAyah": 123,
+      "endSurah": 9,
+      "endAyah": 129
+    },
+    {
+      "number": 208,
+      "startSurah": 10,
+      "startAyah": 1,
+      "endSurah": 10,
+      "endAyah": 6
+    },
+    {
+      "number": 209,
+      "startSurah": 10,
+      "startAyah": 7,
+      "endSurah": 10,
+      "endAyah": 14
+    },
+    {
+      "number": 210,
+      "startSurah": 10,
+      "startAyah": 15,
+      "endSurah": 10,
+      "endAyah": 20
+    },
+    {
+      "number": 211,
+      "startSurah": 10,
+      "startAyah": 21,
+      "endSurah": 10,
+      "endAyah": 25
+    },
+    {
+      "number": 212,
+      "startSurah": 10,
+      "startAyah": 26,
+      "endSurah": 10,
+      "endAyah": 33
+    },
+    {
+      "number": 213,
+      "startSurah": 10,
+      "startAyah": 34,
+      "endSurah": 10,
+      "endAyah": 42
+    },
+    {
+      "number": 214,
+      "startSurah": 10,
+      "startAyah": 43,
+      "endSurah": 10,
+      "endAyah": 53
+    },
+    {
+      "number": 215,
+      "startSurah": 10,
+      "startAyah": 54,
+      "endSurah": 10,
+      "endAyah": 61
+    },
+    {
+      "number": 216,
+      "startSurah": 10,
+      "startAyah": 62,
+      "endSurah": 10,
+      "endAyah": 70
+    },
+    {
+      "number": 217,
+      "startSurah": 10,
+      "startAyah": 71,
+      "endSurah": 10,
+      "endAyah": 78
+    },
+    {
+      "number": 218,
+      "startSurah": 10,
+      "startAyah": 79,
+      "endSurah": 10,
+      "endAyah": 88
+    },
+    {
+      "number": 219,
+      "startSurah": 10,
+      "startAyah": 89,
+      "endSurah": 10,
+      "endAyah": 97
+    },
+    {
+      "number": 220,
+      "startSurah": 10,
+      "startAyah": 98,
+      "endSurah": 10,
+      "endAyah": 106
+    },
+    {
+      "number": 221,
+      "startSurah": 10,
+      "startAyah": 107,
+      "endSurah": 11,
+      "endAyah": 5
+    },
+    {
+      "number": 222,
+      "startSurah": 11,
+      "startAyah": 6,
+      "endSurah": 11,
+      "endAyah": 12
+    },
+    {
+      "number": 223,
+      "startSurah": 11,
+      "startAyah": 13,
+      "endSurah": 11,
+      "endAyah": 19
+    },
+    {
+      "number": 224,
+      "startSurah": 11,
+      "startAyah": 20,
+      "endSurah": 11,
+      "endAyah": 28
+    },
+    {
+      "number": 225,
+      "startSurah": 11,
+      "startAyah": 29,
+      "endSurah": 11,
+      "endAyah": 37
+    },
+    {
+      "number": 226,
+      "startSurah": 11,
+      "startAyah": 38,
+      "endSurah": 11,
+      "endAyah": 45
+    },
+    {
+      "number": 227,
+      "startSurah": 11,
+      "startAyah": 46,
+      "endSurah": 11,
+      "endAyah": 53
+    },
+    {
+      "number": 228,
+      "startSurah": 11,
+      "startAyah": 54,
+      "endSurah": 11,
+      "endAyah": 62
+    },
+    {
+      "number": 229,
+      "startSurah": 11,
+      "startAyah": 63,
+      "endSurah": 11,
+      "endAyah": 71
+    },
+    {
+      "number": 230,
+      "startSurah": 11,
+      "startAyah": 72,
+      "endSurah": 11,
+      "endAyah": 81
+    },
+    {
+      "number": 231,
+      "startSurah": 11,
+      "startAyah": 82,
+      "endSurah": 11,
+      "endAyah": 88
+    },
+    {
+      "number": 232,
+      "startSurah": 11,
+      "startAyah": 89,
+      "endSurah": 11,
+      "endAyah": 97
+    },
+    {
+      "number": 233,
+      "startSurah": 11,
+      "startAyah": 98,
+      "endSurah": 11,
+      "endAyah": 108
+    },
+    {
+      "number": 234,
+      "startSurah": 11,
+      "startAyah": 109,
+      "endSurah": 11,
+      "endAyah": 117
+    },
+    {
+      "number": 235,
+      "startSurah": 11,
+      "startAyah": 118,
+      "endSurah": 12,
+      "endAyah": 4
+    },
+    {
+      "number": 236,
+      "startSurah": 12,
+      "startAyah": 5,
+      "endSurah": 12,
+      "endAyah": 14
+    },
+    {
+      "number": 237,
+      "startSurah": 12,
+      "startAyah": 15,
+      "endSurah": 12,
+      "endAyah": 22
+    },
+    {
+      "number": 238,
+      "startSurah": 12,
+      "startAyah": 23,
+      "endSurah": 12,
+      "endAyah": 30
+    },
+    {
+      "number": 239,
+      "startSurah": 12,
+      "startAyah": 31,
+      "endSurah": 12,
+      "endAyah": 37
+    },
+    {
+      "number": 240,
+      "startSurah": 12,
+      "startAyah": 38,
+      "endSurah": 12,
+      "endAyah": 43
+    },
+    {
+      "number": 241,
+      "startSurah": 12,
+      "startAyah": 44,
+      "endSurah": 12,
+      "endAyah": 52
+    },
+    {
+      "number": 242,
+      "startSurah": 12,
+      "startAyah": 53,
+      "endSurah": 12,
+      "endAyah": 63
+    },
+    {
+      "number": 243,
+      "startSurah": 12,
+      "startAyah": 64,
+      "endSurah": 12,
+      "endAyah": 69
+    },
+    {
+      "number": 244,
+      "startSurah": 12,
+      "startAyah": 70,
+      "endSurah": 12,
+      "endAyah": 78
+    },
+    {
+      "number": 245,
+      "startSurah": 12,
+      "startAyah": 79,
+      "endSurah": 12,
+      "endAyah": 86
+    },
+    {
+      "number": 246,
+      "startSurah": 12,
+      "startAyah": 87,
+      "endSurah": 12,
+      "endAyah": 95
+    },
+    {
+      "number": 247,
+      "startSurah": 12,
+      "startAyah": 96,
+      "endSurah": 12,
+      "endAyah": 103
+    },
+    {
+      "number": 248,
+      "startSurah": 12,
+      "startAyah": 104,
+      "endSurah": 12,
+      "endAyah": 111
+    },
+    {
+      "number": 249,
+      "startSurah": 13,
+      "startAyah": 1,
+      "endSurah": 13,
+      "endAyah": 5
+    },
+    {
+      "number": 250,
+      "startSurah": 13,
+      "startAyah": 6,
+      "endSurah": 13,
+      "endAyah": 13
+    },
+    {
+      "number": 251,
+      "startSurah": 13,
+      "startAyah": 14,
+      "endSurah": 13,
+      "endAyah": 18
+    },
+    {
+      "number": 252,
+      "startSurah": 13,
+      "startAyah": 19,
+      "endSurah": 13,
+      "endAyah": 28
+    },
+    {
+      "number": 253,
+      "startSurah": 13,
+      "startAyah": 29,
+      "endSurah": 13,
+      "endAyah": 34
+    },
+    {
+      "number": 254,
+      "startSurah": 13,
+      "startAyah": 35,
+      "endSurah": 13,
+      "endAyah": 42
+    },
+    {
+      "number": 255,
+      "startSurah": 13,
+      "startAyah": 43,
+      "endSurah": 14,
+      "endAyah": 5
+    },
+    {
+      "number": 256,
+      "startSurah": 14,
+      "startAyah": 6,
+      "endSurah": 14,
+      "endAyah": 10
+    },
+    {
+      "number": 257,
+      "startSurah": 14,
+      "startAyah": 11,
+      "endSurah": 14,
+      "endAyah": 18
+    },
+    {
+      "number": 258,
+      "startSurah": 14,
+      "startAyah": 19,
+      "endSurah": 14,
+      "endAyah": 24
+    },
+    {
+      "number": 259,
+      "startSurah": 14,
+      "startAyah": 25,
+      "endSurah": 14,
+      "endAyah": 33
+    },
+    {
+      "number": 260,
+      "startSurah": 14,
+      "startAyah": 34,
+      "endSurah": 14,
+      "endAyah": 42
+    },
+    {
+      "number": 261,
+      "startSurah": 14,
+      "startAyah": 43,
+      "endSurah": 14,
+      "endAyah": 52
+    },
+    {
+      "number": 262,
+      "startSurah": 15,
+      "startAyah": 1,
+      "endSurah": 15,
+      "endAyah": 15
+    },
+    {
+      "number": 263,
+      "startSurah": 15,
+      "startAyah": 16,
+      "endSurah": 15,
+      "endAyah": 31
+    },
+    {
+      "number": 264,
+      "startSurah": 15,
+      "startAyah": 32,
+      "endSurah": 15,
+      "endAyah": 51
+    },
+    {
+      "number": 265,
+      "startSurah": 15,
+      "startAyah": 52,
+      "endSurah": 15,
+      "endAyah": 70
+    },
+    {
+      "number": 266,
+      "startSurah": 15,
+      "startAyah": 71,
+      "endSurah": 15,
+      "endAyah": 90
+    },
+    {
+      "number": 267,
+      "startSurah": 15,
+      "startAyah": 91,
+      "endSurah": 16,
+      "endAyah": 6
+    },
+    {
+      "number": 268,
+      "startSurah": 16,
+      "startAyah": 7,
+      "endSurah": 16,
+      "endAyah": 14
+    },
+    {
+      "number": 269,
+      "startSurah": 16,
+      "startAyah": 15,
+      "endSurah": 16,
+      "endAyah": 26
+    },
+    {
+      "number": 270,
+      "startSurah": 16,
+      "startAyah": 27,
+      "endSurah": 16,
+      "endAyah": 34
+    },
+    {
+      "number": 271,
+      "startSurah": 16,
+      "startAyah": 35,
+      "endSurah": 16,
+      "endAyah": 42
+    },
+    {
+      "number": 272,
+      "startSurah": 16,
+      "startAyah": 43,
+      "endSurah": 16,
+      "endAyah": 54
+    },
+    {
+      "number": 273,
+      "startSurah": 16,
+      "startAyah": 55,
+      "endSurah": 16,
+      "endAyah": 64
+    },
+    {
+      "number": 274,
+      "startSurah": 16,
+      "startAyah": 65,
+      "endSurah": 16,
+      "endAyah": 72
+    },
+    {
+      "number": 275,
+      "startSurah": 16,
+      "startAyah": 73,
+      "endSurah": 16,
+      "endAyah": 79
+    },
+    {
+      "number": 276,
+      "startSurah": 16,
+      "startAyah": 80,
+      "endSurah": 16,
+      "endAyah": 87
+    },
+    {
+      "number": 277,
+      "startSurah": 16,
+      "startAyah": 88,
+      "endSurah": 16,
+      "endAyah": 93
+    },
+    {
+      "number": 278,
+      "startSurah": 16,
+      "startAyah": 94,
+      "endSurah": 16,
+      "endAyah": 102
+    },
+    {
+      "number": 279,
+      "startSurah": 16,
+      "startAyah": 103,
+      "endSurah": 16,
+      "endAyah": 110
+    },
+    {
+      "number": 280,
+      "startSurah": 16,
+      "startAyah": 111,
+      "endSurah": 16,
+      "endAyah": 118
+    },
+    {
+      "number": 281,
+      "startSurah": 16,
+      "startAyah": 119,
+      "endSurah": 16,
+      "endAyah": 128
+    },
+    {
+      "number": 282,
+      "startSurah": 17,
+      "startAyah": 1,
+      "endSurah": 17,
+      "endAyah": 7
+    },
+    {
+      "number": 283,
+      "startSurah": 17,
+      "startAyah": 8,
+      "endSurah": 17,
+      "endAyah": 17
+    },
+    {
+      "number": 284,
+      "startSurah": 17,
+      "startAyah": 18,
+      "endSurah": 17,
+      "endAyah": 27
+    },
+    {
+      "number": 285,
+      "startSurah": 17,
+      "startAyah": 28,
+      "endSurah": 17,
+      "endAyah": 38
+    },
+    {
+      "number": 286,
+      "startSurah": 17,
+      "startAyah": 39,
+      "endSurah": 17,
+      "endAyah": 49
+    },
+    {
+      "number": 287,
+      "startSurah": 17,
+      "startAyah": 50,
+      "endSurah": 17,
+      "endAyah": 58
+    },
+    {
+      "number": 288,
+      "startSurah": 17,
+      "startAyah": 59,
+      "endSurah": 17,
+      "endAyah": 66
+    },
+    {
+      "number": 289,
+      "startSurah": 17,
+      "startAyah": 67,
+      "endSurah": 17,
+      "endAyah": 75
+    },
+    {
+      "number": 290,
+      "startSurah": 17,
+      "startAyah": 76,
+      "endSurah": 17,
+      "endAyah": 86
+    },
+    {
+      "number": 291,
+      "startSurah": 17,
+      "startAyah": 87,
+      "endSurah": 17,
+      "endAyah": 96
+    },
+    {
+      "number": 292,
+      "startSurah": 17,
+      "startAyah": 97,
+      "endSurah": 17,
+      "endAyah": 104
+    },
+    {
+      "number": 293,
+      "startSurah": 17,
+      "startAyah": 105,
+      "endSurah": 18,
+      "endAyah": 4
+    },
+    {
+      "number": 294,
+      "startSurah": 18,
+      "startAyah": 5,
+      "endSurah": 18,
+      "endAyah": 15
+    },
+    {
+      "number": 295,
+      "startSurah": 18,
+      "startAyah": 16,
+      "endSurah": 18,
+      "endAyah": 20
+    },
+    {
+      "number": 296,
+      "startSurah": 18,
+      "startAyah": 21,
+      "endSurah": 18,
+      "endAyah": 27
+    },
+    {
+      "number": 297,
+      "startSurah": 18,
+      "startAyah": 28,
+      "endSurah": 18,
+      "endAyah": 34
+    },
+    {
+      "number": 298,
+      "startSurah": 18,
+      "startAyah": 35,
+      "endSurah": 18,
+      "endAyah": 45
+    },
+    {
+      "number": 299,
+      "startSurah": 18,
+      "startAyah": 46,
+      "endSurah": 18,
+      "endAyah": 53
+    },
+    {
+      "number": 300,
+      "startSurah": 18,
+      "startAyah": 54,
+      "endSurah": 18,
+      "endAyah": 61
+    },
+    {
+      "number": 301,
+      "startSurah": 18,
+      "startAyah": 62,
+      "endSurah": 18,
+      "endAyah": 74
+    },
+    {
+      "number": 302,
+      "startSurah": 18,
+      "startAyah": 75,
+      "endSurah": 18,
+      "endAyah": 83
+    },
+    {
+      "number": 303,
+      "startSurah": 18,
+      "startAyah": 84,
+      "endSurah": 18,
+      "endAyah": 97
+    },
+    {
+      "number": 304,
+      "startSurah": 18,
+      "startAyah": 98,
+      "endSurah": 18,
+      "endAyah": 110
+    },
+    {
+      "number": 305,
+      "startSurah": 19,
+      "startAyah": 1,
+      "endSurah": 19,
+      "endAyah": 11
+    },
+    {
+      "number": 306,
+      "startSurah": 19,
+      "startAyah": 12,
+      "endSurah": 19,
+      "endAyah": 25
+    },
+    {
+      "number": 307,
+      "startSurah": 19,
+      "startAyah": 26,
+      "endSurah": 19,
+      "endAyah": 38
+    },
+    {
+      "number": 308,
+      "startSurah": 19,
+      "startAyah": 39,
+      "endSurah": 19,
+      "endAyah": 51
+    },
+    {
+      "number": 309,
+      "startSurah": 19,
+      "startAyah": 52,
+      "endSurah": 19,
+      "endAyah": 64
+    },
+    {
+      "number": 310,
+      "startSurah": 19,
+      "startAyah": 65,
+      "endSurah": 19,
+      "endAyah": 76
+    },
+    {
+      "number": 311,
+      "startSurah": 19,
+      "startAyah": 77,
+      "endSurah": 19,
+      "endAyah": 95
+    },
+    {
+      "number": 312,
+      "startSurah": 19,
+      "startAyah": 96,
+      "endSurah": 20,
+      "endAyah": 12
+    },
+    {
+      "number": 313,
+      "startSurah": 20,
+      "startAyah": 13,
+      "endSurah": 20,
+      "endAyah": 37
+    },
+    {
+      "number": 314,
+      "startSurah": 20,
+      "startAyah": 38,
+      "endSurah": 20,
+      "endAyah": 51
+    },
+    {
+      "number": 315,
+      "startSurah": 20,
+      "startAyah": 52,
+      "endSurah": 20,
+      "endAyah": 64
+    },
+    {
+      "number": 316,
+      "startSurah": 20,
+      "startAyah": 65,
+      "endSurah": 20,
+      "endAyah": 76
+    },
+    {
+      "number": 317,
+      "startSurah": 20,
+      "startAyah": 77,
+      "endSurah": 20,
+      "endAyah": 87
+    },
+    {
+      "number": 318,
+      "startSurah": 20,
+      "startAyah": 88,
+      "endSurah": 20,
+      "endAyah": 98
+    },
+    {
+      "number": 319,
+      "startSurah": 20,
+      "startAyah": 99,
+      "endSurah": 20,
+      "endAyah": 113
+    },
+    {
+      "number": 320,
+      "startSurah": 20,
+      "startAyah": 114,
+      "endSurah": 20,
+      "endAyah": 125
+    },
+    {
+      "number": 321,
+      "startSurah": 20,
+      "startAyah": 126,
+      "endSurah": 20,
+      "endAyah": 135
+    },
+    {
+      "number": 322,
+      "startSurah": 21,
+      "startAyah": 1,
+      "endSurah": 21,
+      "endAyah": 10
+    },
+    {
+      "number": 323,
+      "startSurah": 21,
+      "startAyah": 11,
+      "endSurah": 21,
+      "endAyah": 24
+    },
+    {
+      "number": 324,
+      "startSurah": 21,
+      "startAyah": 25,
+      "endSurah": 21,
+      "endAyah": 35
+    },
+    {
+      "number": 325,
+      "startSurah": 21,
+      "startAyah": 36,
+      "endSurah": 21,
+      "endAyah": 44
+    },
+    {
+      "number": 326,
+      "startSurah": 21,
+      "startAyah": 45,
+      "endSurah": 21,
+      "endAyah": 57
+    },
+    {
+      "number": 327,
+      "startSurah": 21,
+      "startAyah": 58,
+      "endSurah": 21,
+      "endAyah": 72
+    },
+    {
+      "number": 328,
+      "startSurah": 21,
+      "startAyah": 73,
+      "endSurah": 21,
+      "endAyah": 81
+    },
+    {
+      "number": 329,
+      "startSurah": 21,
+      "startAyah": 82,
+      "endSurah": 21,
+      "endAyah": 90
+    },
+    {
+      "number": 330,
+      "startSurah": 21,
+      "startAyah": 91,
+      "endSurah": 21,
+      "endAyah": 101
+    },
+    {
+      "number": 331,
+      "startSurah": 21,
+      "startAyah": 102,
+      "endSurah": 21,
+      "endAyah": 112
+    },
+    {
+      "number": 332,
+      "startSurah": 22,
+      "startAyah": 1,
+      "endSurah": 22,
+      "endAyah": 5
+    },
+    {
+      "number": 333,
+      "startSurah": 22,
+      "startAyah": 6,
+      "endSurah": 22,
+      "endAyah": 15
+    },
+    {
+      "number": 334,
+      "startSurah": 22,
+      "startAyah": 16,
+      "endSurah": 22,
+      "endAyah": 23
+    },
+    {
+      "number": 335,
+      "startSurah": 22,
+      "startAyah": 24,
+      "endSurah": 22,
+      "endAyah": 30
+    },
+    {
+      "number": 336,
+      "startSurah": 22,
+      "startAyah": 31,
+      "endSurah": 22,
+      "endAyah": 38
+    },
+    {
+      "number": 337,
+      "startSurah": 22,
+      "startAyah": 39,
+      "endSurah": 22,
+      "endAyah": 46
+    },
+    {
+      "number": 338,
+      "startSurah": 22,
+      "startAyah": 47,
+      "endSurah": 22,
+      "endAyah": 55
+    },
+    {
+      "number": 339,
+      "startSurah": 22,
+      "startAyah": 56,
+      "endSurah": 22,
+      "endAyah": 64
+    },
+    {
+      "number": 340,
+      "startSurah": 22,
+      "startAyah": 65,
+      "endSurah": 22,
+      "endAyah": 72
+    },
+    {
+      "number": 341,
+      "startSurah": 22,
+      "startAyah": 73,
+      "endSurah": 22,
+      "endAyah": 78
+    },
+    {
+      "number": 342,
+      "startSurah": 23,
+      "startAyah": 1,
+      "endSurah": 23,
+      "endAyah": 17
+    },
+    {
+      "number": 343,
+      "startSurah": 23,
+      "startAyah": 18,
+      "endSurah": 23,
+      "endAyah": 27
+    },
+    {
+      "number": 344,
+      "startSurah": 23,
+      "startAyah": 28,
+      "endSurah": 23,
+      "endAyah": 42
+    },
+    {
+      "number": 345,
+      "startSurah": 23,
+      "startAyah": 43,
+      "endSurah": 23,
+      "endAyah": 59
+    },
+    {
+      "number": 346,
+      "startSurah": 23,
+      "startAyah": 60,
+      "endSurah": 23,
+      "endAyah": 74
+    },
+    {
+      "number": 347,
+      "startSurah": 23,
+      "startAyah": 75,
+      "endSurah": 23,
+      "endAyah": 89
+    },
+    {
+      "number": 348,
+      "startSurah": 23,
+      "startAyah": 90,
+      "endSurah": 23,
+      "endAyah": 104
+    },
+    {
+      "number": 349,
+      "startSurah": 23,
+      "startAyah": 105,
+      "endSurah": 23,
+      "endAyah": 118
+    },
+    {
+      "number": 350,
+      "startSurah": 24,
+      "startAyah": 1,
+      "endSurah": 24,
+      "endAyah": 10
+    },
+    {
+      "number": 351,
+      "startSurah": 24,
+      "startAyah": 11,
+      "endSurah": 24,
+      "endAyah": 20
+    },
+    {
+      "number": 352,
+      "startSurah": 24,
+      "startAyah": 21,
+      "endSurah": 24,
+      "endAyah": 27
+    },
+    {
+      "number": 353,
+      "startSurah": 24,
+      "startAyah": 28,
+      "endSurah": 24,
+      "endAyah": 31
+    },
+    {
+      "number": 354,
+      "startSurah": 24,
+      "startAyah": 32,
+      "endSurah": 24,
+      "endAyah": 36
+    },
+    {
+      "number": 355,
+      "startSurah": 24,
+      "startAyah": 37,
+      "endSurah": 24,
+      "endAyah": 43
+    },
+    {
+      "number": 356,
+      "startSurah": 24,
+      "startAyah": 44,
+      "endSurah": 24,
+      "endAyah": 53
+    },
+    {
+      "number": 357,
+      "startSurah": 24,
+      "startAyah": 54,
+      "endSurah": 24,
+      "endAyah": 58
+    },
+    {
+      "number": 358,
+      "startSurah": 24,
+      "startAyah": 59,
+      "endSurah": 24,
+      "endAyah": 61
+    },
+    {
+      "number": 359,
+      "startSurah": 24,
+      "startAyah": 62,
+      "endSurah": 25,
+      "endAyah": 2
+    },
+    {
+      "number": 360,
+      "startSurah": 25,
+      "startAyah": 3,
+      "endSurah": 25,
+      "endAyah": 11
+    },
+    {
+      "number": 361,
+      "startSurah": 25,
+      "startAyah": 12,
+      "endSurah": 25,
+      "endAyah": 20
+    },
+    {
+      "number": 362,
+      "startSurah": 25,
+      "startAyah": 21,
+      "endSurah": 25,
+      "endAyah": 32
+    },
+    {
+      "number": 363,
+      "startSurah": 25,
+      "startAyah": 33,
+      "endSurah": 25,
+      "endAyah": 43
+    },
+    {
+      "number": 364,
+      "startSurah": 25,
+      "startAyah": 44,
+      "endSurah": 25,
+      "endAyah": 55
+    },
+    {
+      "number": 365,
+      "startSurah": 25,
+      "startAyah": 56,
+      "endSurah": 25,
+      "endAyah": 67
+    },
+    {
+      "number": 366,
+      "startSurah": 25,
+      "startAyah": 68,
+      "endSurah": 25,
+      "endAyah": 77
+    },
+    {
+      "number": 367,
+      "startSurah": 26,
+      "startAyah": 1,
+      "endSurah": 26,
+      "endAyah": 19
+    },
+    {
+      "number": 368,
+      "startSurah": 26,
+      "startAyah": 20,
+      "endSurah": 26,
+      "endAyah": 39
+    },
+    {
+      "number": 369,
+      "startSurah": 26,
+      "startAyah": 40,
+      "endSurah": 26,
+      "endAyah": 60
+    },
+    {
+      "number": 370,
+      "startSurah": 26,
+      "startAyah": 61,
+      "endSurah": 26,
+      "endAyah": 83
+    },
+    {
+      "number": 371,
+      "startSurah": 26,
+      "startAyah": 84,
+      "endSurah": 26,
+      "endAyah": 111
+    },
+    {
+      "number": 372,
+      "startSurah": 26,
+      "startAyah": 112,
+      "endSurah": 26,
+      "endAyah": 136
+    },
+    {
+      "number": 373,
+      "startSurah": 26,
+      "startAyah": 137,
+      "endSurah": 26,
+      "endAyah": 159
+    },
+    {
+      "number": 374,
+      "startSurah": 26,
+      "startAyah": 160,
+      "endSurah": 26,
+      "endAyah": 183
+    },
+    {
+      "number": 375,
+      "startSurah": 26,
+      "startAyah": 184,
+      "endSurah": 26,
+      "endAyah": 206
+    },
+    {
+      "number": 376,
+      "startSurah": 26,
+      "startAyah": 207,
+      "endSurah": 26,
+      "endAyah": 227
+    },
+    {
+      "number": 377,
+      "startSurah": 27,
+      "startAyah": 1,
+      "endSurah": 27,
+      "endAyah": 13
+    },
+    {
+      "number": 378,
+      "startSurah": 27,
+      "startAyah": 14,
+      "endSurah": 27,
+      "endAyah": 22
+    },
+    {
+      "number": 379,
+      "startSurah": 27,
+      "startAyah": 23,
+      "endSurah": 27,
+      "endAyah": 35
+    },
+    {
+      "number": 380,
+      "startSurah": 27,
+      "startAyah": 36,
+      "endSurah": 27,
+      "endAyah": 44
+    },
+    {
+      "number": 381,
+      "startSurah": 27,
+      "startAyah": 45,
+      "endSurah": 27,
+      "endAyah": 55
+    },
+    {
+      "number": 382,
+      "startSurah": 27,
+      "startAyah": 56,
+      "endSurah": 27,
+      "endAyah": 63
+    },
+    {
+      "number": 383,
+      "startSurah": 27,
+      "startAyah": 64,
+      "endSurah": 27,
+      "endAyah": 76
+    },
+    {
+      "number": 384,
+      "startSurah": 27,
+      "startAyah": 77,
+      "endSurah": 27,
+      "endAyah": 88
+    },
+    {
+      "number": 385,
+      "startSurah": 27,
+      "startAyah": 89,
+      "endSurah": 28,
+      "endAyah": 5
+    },
+    {
+      "number": 386,
+      "startSurah": 28,
+      "startAyah": 6,
+      "endSurah": 28,
+      "endAyah": 13
+    },
+    {
+      "number": 387,
+      "startSurah": 28,
+      "startAyah": 14,
+      "endSurah": 28,
+      "endAyah": 21
+    },
+    {
+      "number": 388,
+      "startSurah": 28,
+      "startAyah": 22,
+      "endSurah": 28,
+      "endAyah": 28
+    },
+    {
+      "number": 389,
+      "startSurah": 28,
+      "startAyah": 29,
+      "endSurah": 28,
+      "endAyah": 35
+    },
+    {
+      "number": 390,
+      "startSurah": 28,
+      "startAyah": 36,
+      "endSurah": 28,
+      "endAyah": 43
+    },
+    {
+      "number": 391,
+      "startSurah": 28,
+      "startAyah": 44,
+      "endSurah": 28,
+      "endAyah": 50
+    },
+    {
+      "number": 392,
+      "startSurah": 28,
+      "startAyah": 51,
+      "endSurah": 28,
+      "endAyah": 59
+    },
+    {
+      "number": 393,
+      "startSurah": 28,
+      "startAyah": 60,
+      "endSurah": 28,
+      "endAyah": 70
+    },
+    {
+      "number": 394,
+      "startSurah": 28,
+      "startAyah": 71,
+      "endSurah": 28,
+      "endAyah": 77
+    },
+    {
+      "number": 395,
+      "startSurah": 28,
+      "startAyah": 78,
+      "endSurah": 28,
+      "endAyah": 84
+    },
+    {
+      "number": 396,
+      "startSurah": 28,
+      "startAyah": 85,
+      "endSurah": 29,
+      "endAyah": 6
+    },
+    {
+      "number": 397,
+      "startSurah": 29,
+      "startAyah": 7,
+      "endSurah": 29,
+      "endAyah": 14
+    },
+    {
+      "number": 398,
+      "startSurah": 29,
+      "startAyah": 15,
+      "endSurah": 29,
+      "endAyah": 23
+    },
+    {
+      "number": 399,
+      "startSurah": 29,
+      "startAyah": 24,
+      "endSurah": 29,
+      "endAyah": 30
+    },
+    {
+      "number": 400,
+      "startSurah": 29,
+      "startAyah": 31,
+      "endSurah": 29,
+      "endAyah": 38
+    },
+    {
+      "number": 401,
+      "startSurah": 29,
+      "startAyah": 39,
+      "endSurah": 29,
+      "endAyah": 45
+    },
+    {
+      "number": 402,
+      "startSurah": 29,
+      "startAyah": 46,
+      "endSurah": 29,
+      "endAyah": 52
+    },
+    {
+      "number": 403,
+      "startSurah": 29,
+      "startAyah": 53,
+      "endSurah": 29,
+      "endAyah": 63
+    },
+    {
+      "number": 404,
+      "startSurah": 29,
+      "startAyah": 64,
+      "endSurah": 30,
+      "endAyah": 5
+    },
+    {
+      "number": 405,
+      "startSurah": 30,
+      "startAyah": 6,
+      "endSurah": 30,
+      "endAyah": 15
+    },
+    {
+      "number": 406,
+      "startSurah": 30,
+      "startAyah": 16,
+      "endSurah": 30,
+      "endAyah": 24
+    },
+    {
+      "number": 407,
+      "startSurah": 30,
+      "startAyah": 25,
+      "endSurah": 30,
+      "endAyah": 32
+    },
+    {
+      "number": 408,
+      "startSurah": 30,
+      "startAyah": 33,
+      "endSurah": 30,
+      "endAyah": 41
+    },
+    {
+      "number": 409,
+      "startSurah": 30,
+      "startAyah": 42,
+      "endSurah": 30,
+      "endAyah": 50
+    },
+    {
+      "number": 410,
+      "startSurah": 30,
+      "startAyah": 51,
+      "endSurah": 30,
+      "endAyah": 60
+    },
+    {
+      "number": 411,
+      "startSurah": 31,
+      "startAyah": 1,
+      "endSurah": 31,
+      "endAyah": 11
+    },
+    {
+      "number": 412,
+      "startSurah": 31,
+      "startAyah": 12,
+      "endSurah": 31,
+      "endAyah": 19
+    },
+    {
+      "number": 413,
+      "startSurah": 31,
+      "startAyah": 20,
+      "endSurah": 31,
+      "endAyah": 28
+    },
+    {
+      "number": 414,
+      "startSurah": 31,
+      "startAyah": 29,
+      "endSurah": 31,
+      "endAyah": 34
+    },
+    {
+      "number": 415,
+      "startSurah": 32,
+      "startAyah": 1,
+      "endSurah": 32,
+      "endAyah": 11
+    },
+    {
+      "number": 416,
+      "startSurah": 32,
+      "startAyah": 12,
+      "endSurah": 32,
+      "endAyah": 20
+    },
+    {
+      "number": 417,
+      "startSurah": 32,
+      "startAyah": 21,
+      "endSurah": 32,
+      "endAyah": 30
+    },
+    {
+      "number": 418,
+      "startSurah": 33,
+      "startAyah": 1,
+      "endSurah": 33,
+      "endAyah": 6
+    },
+    {
+      "number": 419,
+      "startSurah": 33,
+      "startAyah": 7,
+      "endSurah": 33,
+      "endAyah": 15
+    },
+    {
+      "number": 420,
+      "startSurah": 33,
+      "startAyah": 16,
+      "endSurah": 33,
+      "endAyah": 22
+    },
+    {
+      "number": 421,
+      "startSurah": 33,
+      "startAyah": 23,
+      "endSurah": 33,
+      "endAyah": 30
+    },
+    {
+      "number": 422,
+      "startSurah": 33,
+      "startAyah": 31,
+      "endSurah": 33,
+      "endAyah": 35
+    },
+    {
+      "number": 423,
+      "startSurah": 33,
+      "startAyah": 36,
+      "endSurah": 33,
+      "endAyah": 43
+    },
+    {
+      "number": 424,
+      "startSurah": 33,
+      "startAyah": 44,
+      "endSurah": 33,
+      "endAyah": 50
+    },
+    {
+      "number": 425,
+      "startSurah": 33,
+      "startAyah": 51,
+      "endSurah": 33,
+      "endAyah": 54
+    },
+    {
+      "number": 426,
+      "startSurah": 33,
+      "startAyah": 55,
+      "endSurah": 33,
+      "endAyah": 62
+    },
+    {
+      "number": 427,
+      "startSurah": 33,
+      "startAyah": 63,
+      "endSurah": 33,
+      "endAyah": 73
+    },
+    {
+      "number": 428,
+      "startSurah": 34,
+      "startAyah": 1,
+      "endSurah": 34,
+      "endAyah": 7
+    },
+    {
+      "number": 429,
+      "startSurah": 34,
+      "startAyah": 8,
+      "endSurah": 34,
+      "endAyah": 14
+    },
+    {
+      "number": 430,
+      "startSurah": 34,
+      "startAyah": 15,
+      "endSurah": 34,
+      "endAyah": 22
+    },
+    {
+      "number": 431,
+      "startSurah": 34,
+      "startAyah": 23,
+      "endSurah": 34,
+      "endAyah": 31
+    },
+    {
+      "number": 432,
+      "startSurah": 34,
+      "startAyah": 32,
+      "endSurah": 34,
+      "endAyah": 39
+    },
+    {
+      "number": 433,
+      "startSurah": 34,
+      "startAyah": 40,
+      "endSurah": 34,
+      "endAyah": 48
+    },
+    {
+      "number": 434,
+      "startSurah": 34,
+      "startAyah": 49,
+      "endSurah": 35,
+      "endAyah": 3
+    },
+    {
+      "number": 435,
+      "startSurah": 35,
+      "startAyah": 4,
+      "endSurah": 35,
+      "endAyah": 11
+    },
+    {
+      "number": 436,
+      "startSurah": 35,
+      "startAyah": 12,
+      "endSurah": 35,
+      "endAyah": 18
+    },
+    {
+      "number": 437,
+      "startSurah": 35,
+      "startAyah": 19,
+      "endSurah": 35,
+      "endAyah": 30
+    },
+    {
+      "number": 438,
+      "startSurah": 35,
+      "startAyah": 31,
+      "endSurah": 35,
+      "endAyah": 38
+    },
+    {
+      "number": 439,
+      "startSurah": 35,
+      "startAyah": 39,
+      "endSurah": 35,
+      "endAyah": 44
+    },
+    {
+      "number": 440,
+      "startSurah": 35,
+      "startAyah": 45,
+      "endSurah": 36,
+      "endAyah": 12
+    },
+    {
+      "number": 441,
+      "startSurah": 36,
+      "startAyah": 13,
+      "endSurah": 36,
+      "endAyah": 27
+    },
+    {
+      "number": 442,
+      "startSurah": 36,
+      "startAyah": 28,
+      "endSurah": 36,
+      "endAyah": 40
+    },
+    {
+      "number": 443,
+      "startSurah": 36,
+      "startAyah": 41,
+      "endSurah": 36,
+      "endAyah": 54
+    },
+    {
+      "number": 444,
+      "startSurah": 36,
+      "startAyah": 55,
+      "endSurah": 36,
+      "endAyah": 70
+    },
+    {
+      "number": 445,
+      "startSurah": 36,
+      "startAyah": 71,
+      "endSurah": 36,
+      "endAyah": 83
+    },
+    {
+      "number": 446,
+      "startSurah": 37,
+      "startAyah": 1,
+      "endSurah": 37,
+      "endAyah": 24
+    },
+    {
+      "number": 447,
+      "startSurah": 37,
+      "startAyah": 25,
+      "endSurah": 37,
+      "endAyah": 51
+    },
+    {
+      "number": 448,
+      "startSurah": 37,
+      "startAyah": 52,
+      "endSurah": 37,
+      "endAyah": 76
+    },
+    {
+      "number": 449,
+      "startSurah": 37,
+      "startAyah": 77,
+      "endSurah": 37,
+      "endAyah": 102
+    },
+    {
+      "number": 450,
+      "startSurah": 37,
+      "startAyah": 103,
+      "endSurah": 37,
+      "endAyah": 126
+    },
+    {
+      "number": 451,
+      "startSurah": 37,
+      "startAyah": 127,
+      "endSurah": 37,
+      "endAyah": 153
+    },
+    {
+      "number": 452,
+      "startSurah": 37,
+      "startAyah": 154,
+      "endSurah": 37,
+      "endAyah": 182
+    },
+    {
+      "number": 453,
+      "startSurah": 38,
+      "startAyah": 1,
+      "endSurah": 38,
+      "endAyah": 16
+    },
+    {
+      "number": 454,
+      "startSurah": 38,
+      "startAyah": 17,
+      "endSurah": 38,
+      "endAyah": 26
+    },
+    {
+      "number": 455,
+      "startSurah": 38,
+      "startAyah": 27,
+      "endSurah": 38,
+      "endAyah": 42
+    },
+    {
+      "number": 456,
+      "startSurah": 38,
+      "startAyah": 43,
+      "endSurah": 38,
+      "endAyah": 61
+    },
+    {
+      "number": 457,
+      "startSurah": 38,
+      "startAyah": 62,
+      "endSurah": 38,
+      "endAyah": 83
+    },
+    {
+      "number": 458,
+      "startSurah": 38,
+      "startAyah": 84,
+      "endSurah": 39,
+      "endAyah": 5
+    },
+    {
+      "number": 459,
+      "startSurah": 39,
+      "startAyah": 6,
+      "endSurah": 39,
+      "endAyah": 10
+    },
+    {
+      "number": 460,
+      "startSurah": 39,
+      "startAyah": 11,
+      "endSurah": 39,
+      "endAyah": 21
+    },
+    {
+      "number": 461,
+      "startSurah": 39,
+      "startAyah": 22,
+      "endSurah": 39,
+      "endAyah": 31
+    },
+    {
+      "number": 462,
+      "startSurah": 39,
+      "startAyah": 32,
+      "endSurah": 39,
+      "endAyah": 40
+    },
+    {
+      "number": 463,
+      "startSurah": 39,
+      "startAyah": 41,
+      "endSurah": 39,
+      "endAyah": 47
+    },
+    {
+      "number": 464,
+      "startSurah": 39,
+      "startAyah": 48,
+      "endSurah": 39,
+      "endAyah": 56
+    },
+    {
+      "number": 465,
+      "startSurah": 39,
+      "startAyah": 57,
+      "endSurah": 39,
+      "endAyah": 67
+    },
+    {
+      "number": 466,
+      "startSurah": 39,
+      "startAyah": 68,
+      "endSurah": 39,
+      "endAyah": 74
+    },
+    {
+      "number": 467,
+      "startSurah": 39,
+      "startAyah": 75,
+      "endSurah": 40,
+      "endAyah": 7
+    },
+    {
+      "number": 468,
+      "startSurah": 40,
+      "startAyah": 8,
+      "endSurah": 40,
+      "endAyah": 16
+    },
+    {
+      "number": 469,
+      "startSurah": 40,
+      "startAyah": 17,
+      "endSurah": 40,
+      "endAyah": 25
+    },
+    {
+      "number": 470,
+      "startSurah": 40,
+      "startAyah": 26,
+      "endSurah": 40,
+      "endAyah": 33
+    },
+    {
+      "number": 471,
+      "startSurah": 40,
+      "startAyah": 34,
+      "endSurah": 40,
+      "endAyah": 40
+    },
+    {
+      "number": 472,
+      "startSurah": 40,
+      "startAyah": 41,
+      "endSurah": 40,
+      "endAyah": 49
+    },
+    {
+      "number": 473,
+      "startSurah": 40,
+      "startAyah": 50,
+      "endSurah": 40,
+      "endAyah": 58
+    },
+    {
+      "number": 474,
+      "startSurah": 40,
+      "startAyah": 59,
+      "endSurah": 40,
+      "endAyah": 66
+    },
+    {
+      "number": 475,
+      "startSurah": 40,
+      "startAyah": 67,
+      "endSurah": 40,
+      "endAyah": 77
+    },
+    {
+      "number": 476,
+      "startSurah": 40,
+      "startAyah": 78,
+      "endSurah": 40,
+      "endAyah": 85
+    },
+    {
+      "number": 477,
+      "startSurah": 41,
+      "startAyah": 1,
+      "endSurah": 41,
+      "endAyah": 11
+    },
+    {
+      "number": 478,
+      "startSurah": 41,
+      "startAyah": 12,
+      "endSurah": 41,
+      "endAyah": 20
+    },
+    {
+      "number": 479,
+      "startSurah": 41,
+      "startAyah": 21,
+      "endSurah": 41,
+      "endAyah": 29
+    },
+    {
+      "number": 480,
+      "startSurah": 41,
+      "startAyah": 30,
+      "endSurah": 41,
+      "endAyah": 38
+    },
+    {
+      "number": 481,
+      "startSurah": 41,
+      "startAyah": 39,
+      "endSurah": 41,
+      "endAyah": 46
+    },
+    {
+      "number": 482,
+      "startSurah": 41,
+      "startAyah": 47,
+      "endSurah": 41,
+      "endAyah": 54
+    },
+    {
+      "number": 483,
+      "startSurah": 42,
+      "startAyah": 1,
+      "endSurah": 42,
+      "endAyah": 10
+    },
+    {
+      "number": 484,
+      "startSurah": 42,
+      "startAyah": 11,
+      "endSurah": 42,
+      "endAyah": 15
+    },
+    {
+      "number": 485,
+      "startSurah": 42,
+      "startAyah": 16,
+      "endSurah": 42,
+      "endAyah": 22
+    },
+    {
+      "number": 486,
+      "startSurah": 42,
+      "startAyah": 23,
+      "endSurah": 42,
+      "endAyah": 31
+    },
+    {
+      "number": 487,
+      "startSurah": 42,
+      "startAyah": 32,
+      "endSurah": 42,
+      "endAyah": 44
+    },
+    {
+      "number": 488,
+      "startSurah": 42,
+      "startAyah": 45,
+      "endSurah": 42,
+      "endAyah": 51
+    },
+    {
+      "number": 489,
+      "startSurah": 42,
+      "startAyah": 52,
+      "endSurah": 43,
+      "endAyah": 10
+    },
+    {
+      "number": 490,
+      "startSurah": 43,
+      "startAyah": 11,
+      "endSurah": 43,
+      "endAyah": 22
+    },
+    {
+      "number": 491,
+      "startSurah": 43,
+      "startAyah": 23,
+      "endSurah": 43,
+      "endAyah": 33
+    },
+    {
+      "number": 492,
+      "startSurah": 43,
+      "startAyah": 34,
+      "endSurah": 43,
+      "endAyah": 47
+    },
+    {
+      "number": 493,
+      "startSurah": 43,
+      "startAyah": 48,
+      "endSurah": 43,
+      "endAyah": 60
+    },
+    {
+      "number": 494,
+      "startSurah": 43,
+      "startAyah": 61,
+      "endSurah": 43,
+      "endAyah": 73
+    },
+    {
+      "number": 495,
+      "startSurah": 43,
+      "startAyah": 74,
+      "endSurah": 43,
+      "endAyah": 89
+    },
+    {
+      "number": 496,
+      "startSurah": 44,
+      "startAyah": 1,
+      "endSurah": 44,
+      "endAyah": 18
+    },
+    {
+      "number": 497,
+      "startSurah": 44,
+      "startAyah": 19,
+      "endSurah": 44,
+      "endAyah": 39
+    },
+    {
+      "number": 498,
+      "startSurah": 44,
+      "startAyah": 40,
+      "endSurah": 44,
+      "endAyah": 59
+    },
+    {
+      "number": 499,
+      "startSurah": 45,
+      "startAyah": 1,
+      "endSurah": 45,
+      "endAyah": 13
+    },
+    {
+      "number": 500,
+      "startSurah": 45,
+      "startAyah": 14,
+      "endSurah": 45,
+      "endAyah": 22
+    },
+    {
+      "number": 501,
+      "startSurah": 45,
+      "startAyah": 23,
+      "endSurah": 45,
+      "endAyah": 32
+    },
+    {
+      "number": 502,
+      "startSurah": 45,
+      "startAyah": 33,
+      "endSurah": 46,
+      "endAyah": 5
+    },
+    {
+      "number": 503,
+      "startSurah": 46,
+      "startAyah": 6,
+      "endSurah": 46,
+      "endAyah": 14
+    },
+    {
+      "number": 504,
+      "startSurah": 46,
+      "startAyah": 15,
+      "endSurah": 46,
+      "endAyah": 20
+    },
+    {
+      "number": 505,
+      "startSurah": 46,
+      "startAyah": 21,
+      "endSurah": 46,
+      "endAyah": 28
+    },
+    {
+      "number": 506,
+      "startSurah": 46,
+      "startAyah": 29,
+      "endSurah": 46,
+      "endAyah": 35
+    },
+    {
+      "number": 507,
+      "startSurah": 47,
+      "startAyah": 1,
+      "endSurah": 47,
+      "endAyah": 11
+    },
+    {
+      "number": 508,
+      "startSurah": 47,
+      "startAyah": 12,
+      "endSurah": 47,
+      "endAyah": 19
+    },
+    {
+      "number": 509,
+      "startSurah": 47,
+      "startAyah": 20,
+      "endSurah": 47,
+      "endAyah": 29
+    },
+    {
+      "number": 510,
+      "startSurah": 47,
+      "startAyah": 30,
+      "endSurah": 47,
+      "endAyah": 38
+    },
+    {
+      "number": 511,
+      "startSurah": 48,
+      "startAyah": 1,
+      "endSurah": 48,
+      "endAyah": 9
+    },
+    {
+      "number": 512,
+      "startSurah": 48,
+      "startAyah": 10,
+      "endSurah": 48,
+      "endAyah": 15
+    },
+    {
+      "number": 513,
+      "startSurah": 48,
+      "startAyah": 16,
+      "endSurah": 48,
+      "endAyah": 23
+    },
+    {
+      "number": 514,
+      "startSurah": 48,
+      "startAyah": 24,
+      "endSurah": 48,
+      "endAyah": 28
+    },
+    {
+      "number": 515,
+      "startSurah": 48,
+      "startAyah": 29,
+      "endSurah": 49,
+      "endAyah": 4
+    },
+    {
+      "number": 516,
+      "startSurah": 49,
+      "startAyah": 5,
+      "endSurah": 49,
+      "endAyah": 11
+    },
+    {
+      "number": 517,
+      "startSurah": 49,
+      "startAyah": 12,
+      "endSurah": 49,
+      "endAyah": 18
+    },
+    {
+      "number": 518,
+      "startSurah": 50,
+      "startAyah": 1,
+      "endSurah": 50,
+      "endAyah": 15
+    },
+    {
+      "number": 519,
+      "startSurah": 50,
+      "startAyah": 16,
+      "endSurah": 50,
+      "endAyah": 35
+    },
+    {
+      "number": 520,
+      "startSurah": 50,
+      "startAyah": 36,
+      "endSurah": 51,
+      "endAyah": 6
+    },
+    {
+      "number": 521,
+      "startSurah": 51,
+      "startAyah": 7,
+      "endSurah": 51,
+      "endAyah": 30
+    },
+    {
+      "number": 522,
+      "startSurah": 51,
+      "startAyah": 31,
+      "endSurah": 51,
+      "endAyah": 51
+    },
+    {
+      "number": 523,
+      "startSurah": 51,
+      "startAyah": 52,
+      "endSurah": 52,
+      "endAyah": 14
+    },
+    {
+      "number": 524,
+      "startSurah": 52,
+      "startAyah": 15,
+      "endSurah": 52,
+      "endAyah": 31
+    },
+    {
+      "number": 525,
+      "startSurah": 52,
+      "startAyah": 32,
+      "endSurah": 52,
+      "endAyah": 49
+    },
+    {
+      "number": 526,
+      "startSurah": 53,
+      "startAyah": 1,
+      "endSurah": 53,
+      "endAyah": 26
+    },
+    {
+      "number": 527,
+      "startSurah": 53,
+      "startAyah": 27,
+      "endSurah": 53,
+      "endAyah": 44
+    },
+    {
+      "number": 528,
+      "startSurah": 53,
+      "startAyah": 45,
+      "endSurah": 54,
+      "endAyah": 6
+    },
+    {
+      "number": 529,
+      "startSurah": 54,
+      "startAyah": 7,
+      "endSurah": 54,
+      "endAyah": 27
+    },
+    {
+      "number": 530,
+      "startSurah": 54,
+      "startAyah": 28,
+      "endSurah": 54,
+      "endAyah": 49
+    },
+    {
+      "number": 531,
+      "startSurah": 54,
+      "startAyah": 50,
+      "endSurah": 55,
+      "endAyah": 16
+    },
+    {
+      "number": 532,
+      "startSurah": 55,
+      "startAyah": 17,
+      "endSurah": 55,
+      "endAyah": 40
+    },
+    {
+      "number": 533,
+      "startSurah": 55,
+      "startAyah": 41,
+      "endSurah": 55,
+      "endAyah": 67
+    },
+    {
+      "number": 534,
+      "startSurah": 55,
+      "startAyah": 68,
+      "endSurah": 56,
+      "endAyah": 16
+    },
+    {
+      "number": 535,
+      "startSurah": 56,
+      "startAyah": 17,
+      "endSurah": 56,
+      "endAyah": 50
+    },
+    {
+      "number": 536,
+      "startSurah": 56,
+      "startAyah": 51,
+      "endSurah": 56,
+      "endAyah": 76
+    },
+    {
+      "number": 537,
+      "startSurah": 56,
+      "startAyah": 77,
+      "endSurah": 57,
+      "endAyah": 3
+    },
+    {
+      "number": 538,
+      "startSurah": 57,
+      "startAyah": 4,
+      "endSurah": 57,
+      "endAyah": 11
+    },
+    {
+      "number": 539,
+      "startSurah": 57,
+      "startAyah": 12,
+      "endSurah": 57,
+      "endAyah": 18
+    },
+    {
+      "number": 540,
+      "startSurah": 57,
+      "startAyah": 19,
+      "endSurah": 57,
+      "endAyah": 24
+    },
+    {
+      "number": 541,
+      "startSurah": 57,
+      "startAyah": 25,
+      "endSurah": 57,
+      "endAyah": 29
+    },
+    {
+      "number": 542,
+      "startSurah": 58,
+      "startAyah": 1,
+      "endSurah": 58,
+      "endAyah": 6
+    },
+    {
+      "number": 543,
+      "startSurah": 58,
+      "startAyah": 7,
+      "endSurah": 58,
+      "endAyah": 11
+    },
+    {
+      "number": 544,
+      "startSurah": 58,
+      "startAyah": 12,
+      "endSurah": 58,
+      "endAyah": 21
+    },
+    {
+      "number": 545,
+      "startSurah": 58,
+      "startAyah": 22,
+      "endSurah": 59,
+      "endAyah": 3
+    },
+    {
+      "number": 546,
+      "startSurah": 59,
+      "startAyah": 4,
+      "endSurah": 59,
+      "endAyah": 9
+    },
+    {
+      "number": 547,
+      "startSurah": 59,
+      "startAyah": 10,
+      "endSurah": 59,
+      "endAyah": 16
+    },
+    {
+      "number": 548,
+      "startSurah": 59,
+      "startAyah": 17,
+      "endSurah": 59,
+      "endAyah": 24
+    },
+    {
+      "number": 549,
+      "startSurah": 60,
+      "startAyah": 1,
+      "endSurah": 60,
+      "endAyah": 5
+    },
+    {
+      "number": 550,
+      "startSurah": 60,
+      "startAyah": 6,
+      "endSurah": 60,
+      "endAyah": 11
+    },
+    {
+      "number": 551,
+      "startSurah": 60,
+      "startAyah": 12,
+      "endSurah": 61,
+      "endAyah": 5
+    },
+    {
+      "number": 552,
+      "startSurah": 61,
+      "startAyah": 6,
+      "endSurah": 61,
+      "endAyah": 14
+    },
+    {
+      "number": 553,
+      "startSurah": 62,
+      "startAyah": 1,
+      "endSurah": 62,
+      "endAyah": 8
+    },
+    {
+      "number": 554,
+      "startSurah": 62,
+      "startAyah": 9,
+      "endSurah": 63,
+      "endAyah": 4
+    },
+    {
+      "number": 555,
+      "startSurah": 63,
+      "startAyah": 5,
+      "endSurah": 63,
+      "endAyah": 11
+    },
+    {
+      "number": 556,
+      "startSurah": 64,
+      "startAyah": 1,
+      "endSurah": 64,
+      "endAyah": 9
+    },
+    {
+      "number": 557,
+      "startSurah": 64,
+      "startAyah": 10,
+      "endSurah": 64,
+      "endAyah": 18
+    },
+    {
+      "number": 558,
+      "startSurah": 65,
+      "startAyah": 1,
+      "endSurah": 65,
+      "endAyah": 5
+    },
+    {
+      "number": 559,
+      "startSurah": 65,
+      "startAyah": 6,
+      "endSurah": 65,
+      "endAyah": 12
+    },
+    {
+      "number": 560,
+      "startSurah": 66,
+      "startAyah": 1,
+      "endSurah": 66,
+      "endAyah": 7
+    },
+    {
+      "number": 561,
+      "startSurah": 66,
+      "startAyah": 8,
+      "endSurah": 66,
+      "endAyah": 12
+    },
+    {
+      "number": 562,
+      "startSurah": 67,
+      "startAyah": 1,
+      "endSurah": 67,
+      "endAyah": 12
+    },
+    {
+      "number": 563,
+      "startSurah": 67,
+      "startAyah": 13,
+      "endSurah": 67,
+      "endAyah": 26
+    },
+    {
+      "number": 564,
+      "startSurah": 67,
+      "startAyah": 27,
+      "endSurah": 68,
+      "endAyah": 15
+    },
+    {
+      "number": 565,
+      "startSurah": 68,
+      "startAyah": 16,
+      "endSurah": 68,
+      "endAyah": 42
+    },
+    {
+      "number": 566,
+      "startSurah": 68,
+      "startAyah": 43,
+      "endSurah": 69,
+      "endAyah": 8
+    },
+    {
+      "number": 567,
+      "startSurah": 69,
+      "startAyah": 9,
+      "endSurah": 69,
+      "endAyah": 34
+    },
+    {
+      "number": 568,
+      "startSurah": 69,
+      "startAyah": 35,
+      "endSurah": 70,
+      "endAyah": 10
+    },
+    {
+      "number": 569,
+      "startSurah": 70,
+      "startAyah": 11,
+      "endSurah": 70,
+      "endAyah": 39
+    },
+    {
+      "number": 570,
+      "startSurah": 70,
+      "startAyah": 40,
+      "endSurah": 71,
+      "endAyah": 10
+    },
+    {
+      "number": 571,
+      "startSurah": 71,
+      "startAyah": 11,
+      "endSurah": 71,
+      "endAyah": 28
+    },
+    {
+      "number": 572,
+      "startSurah": 72,
+      "startAyah": 1,
+      "endSurah": 72,
+      "endAyah": 13
+    },
+    {
+      "number": 573,
+      "startSurah": 72,
+      "startAyah": 14,
+      "endSurah": 72,
+      "endAyah": 28
+    },
+    {
+      "number": 574,
+      "startSurah": 73,
+      "startAyah": 1,
+      "endSurah": 73,
+      "endAyah": 19
+    },
+    {
+      "number": 575,
+      "startSurah": 73,
+      "startAyah": 20,
+      "endSurah": 74,
+      "endAyah": 17
+    },
+    {
+      "number": 576,
+      "startSurah": 74,
+      "startAyah": 18,
+      "endSurah": 74,
+      "endAyah": 47
+    },
+    {
+      "number": 577,
+      "startSurah": 74,
+      "startAyah": 48,
+      "endSurah": 75,
+      "endAyah": 19
+    },
+    {
+      "number": 578,
+      "startSurah": 75,
+      "startAyah": 20,
+      "endSurah": 76,
+      "endAyah": 5
+    },
+    {
+      "number": 579,
+      "startSurah": 76,
+      "startAyah": 6,
+      "endSurah": 76,
+      "endAyah": 25
+    },
+    {
+      "number": 580,
+      "startSurah": 76,
+      "startAyah": 26,
+      "endSurah": 77,
+      "endAyah": 19
+    },
+    {
+      "number": 581,
+      "startSurah": 77,
+      "startAyah": 20,
+      "endSurah": 77,
+      "endAyah": 50
+    },
+    {
+      "number": 582,
+      "startSurah": 78,
+      "startAyah": 1,
+      "endSurah": 78,
+      "endAyah": 30
+    },
+    {
+      "number": 583,
+      "startSurah": 78,
+      "startAyah": 31,
+      "endSurah": 79,
+      "endAyah": 15
+    },
+    {
+      "number": 584,
+      "startSurah": 79,
+      "startAyah": 16,
+      "endSurah": 79,
+      "endAyah": 46
+    },
+    {
+      "number": 585,
+      "startSurah": 80,
+      "startAyah": 1,
+      "endSurah": 80,
+      "endAyah": 42
+    },
+    {
+      "number": 586,
+      "startSurah": 81,
+      "startAyah": 1,
+      "endSurah": 81,
+      "endAyah": 29
+    },
+    {
+      "number": 587,
+      "startSurah": 82,
+      "startAyah": 1,
+      "endSurah": 83,
+      "endAyah": 6
+    },
+    {
+      "number": 588,
+      "startSurah": 83,
+      "startAyah": 7,
+      "endSurah": 83,
+      "endAyah": 34
+    },
+    {
+      "number": 589,
+      "startSurah": 83,
+      "startAyah": 35,
+      "endSurah": 84,
+      "endAyah": 25
+    },
+    {
+      "number": 590,
+      "startSurah": 85,
+      "startAyah": 1,
+      "endSurah": 85,
+      "endAyah": 22
+    },
+    {
+      "number": 591,
+      "startSurah": 86,
+      "startAyah": 1,
+      "endSurah": 87,
+      "endAyah": 15
+    },
+    {
+      "number": 592,
+      "startSurah": 87,
+      "startAyah": 16,
+      "endSurah": 88,
+      "endAyah": 26
+    },
+    {
+      "number": 593,
+      "startSurah": 89,
+      "startAyah": 1,
+      "endSurah": 89,
+      "endAyah": 23
+    },
+    {
+      "number": 594,
+      "startSurah": 89,
+      "startAyah": 24,
+      "endSurah": 90,
+      "endAyah": 20
+    },
+    {
+      "number": 595,
+      "startSurah": 91,
+      "startAyah": 1,
+      "endSurah": 92,
+      "endAyah": 14
+    },
+    {
+      "number": 596,
+      "startSurah": 92,
+      "startAyah": 15,
+      "endSurah": 94,
+      "endAyah": 8
+    },
+    {
+      "number": 597,
+      "startSurah": 95,
+      "startAyah": 1,
+      "endSurah": 96,
+      "endAyah": 19
+    },
+    {
+      "number": 598,
+      "startSurah": 97,
+      "startAyah": 1,
+      "endSurah": 98,
+      "endAyah": 7
+    },
+    {
+      "number": 599,
+      "startSurah": 98,
+      "startAyah": 8,
+      "endSurah": 100,
+      "endAyah": 9
+    },
+    {
+      "number": 600,
+      "startSurah": 100,
+      "startAyah": 10,
+      "endSurah": 102,
+      "endAyah": 8
+    },
+    {
+      "number": 601,
+      "startSurah": 103,
+      "startAyah": 1,
+      "endSurah": 105,
+      "endAyah": 5
+    },
+    {
+      "number": 602,
+      "startSurah": 106,
+      "startAyah": 1,
+      "endSurah": 108,
+      "endAyah": 3
+    },
+    {
+      "number": 603,
+      "startSurah": 109,
+      "startAyah": 1,
+      "endSurah": 111,
+      "endAyah": 5
+    },
+    {
+      "number": 604,
+      "startSurah": 112,
+      "startAyah": 1,
+      "endSurah": 114,
+      "endAyah": 6
+    }
+  ]
+}
